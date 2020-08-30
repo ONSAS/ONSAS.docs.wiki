@@ -1,7 +1,3 @@
-Welcome to the ONSAS_Tutorials wiki!
-
----
-
 ## Pasos para desarollar documentación
 
 1) Instalar Julia. En ubuntu, por ejemplo sería: 
@@ -26,3 +22,8 @@ $ julia docs/make.jl
 ```
 
 La documentacion será generada en la carpeta `docs/build`.
+
+## Herramientas
+
+- [Tutorial para configuar JupyerLab](https://subscription.packtpub.com/book/application_development/9781788998369/1/ch01lvl1sec23/configuring-julia-to-work-with-jupyterlab
+)
