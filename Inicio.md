@@ -44,6 +44,7 @@ La documentacion será generada en la carpeta `docs/build`.
 [root@localhost 5.1.0]# cp /usr/lib64/libstdc++.so.6 /home/mforets/Tools/julia-1.3.1-linux-x86_64/julia-1.3.1/lib/julia
 cp: overwrite '/home/mforets/Tools/julia-1.3.1-linux-x86_64/julia-1.3.1/lib/julia/libstdc++.so.6'? yes
 
+# creo que no hace falta
 [root@localhost 5.1.0]# cp /usr/lib64/libstdc++.so.6 /home/mforets/Tools/julia-1.3.1-linux-x86_64/julia-1.3.1/lib/
 ```
 
