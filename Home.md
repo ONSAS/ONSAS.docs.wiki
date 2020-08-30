@@ -6,7 +6,7 @@ Welcome to the ONSAS_Tutorials wiki!
 
 1) Instalar Julia.
 
-2) Abrir una sesion de Julia, instalar `Documente.jl` y descargar el repo de tutoriales.
+2) Abrir una sesion de Julia, instalar `Documenter.jl` y descargar el repo de tutoriales.
 
 ```julia
 julia> ] add Documenter
