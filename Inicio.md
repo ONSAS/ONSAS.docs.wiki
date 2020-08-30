@@ -30,7 +30,7 @@ La documentacion será generada en la carpeta `docs/build`.
 
 ## Integracion con Julia: uso no interactivo
 
-- Intercambiar archivos con `MAT.jl`
+- Intercambiar archivos con [MAT.jl](https://github.com/JuliaIO/MAT.jl).
 
 ## Integracion con Julia: uso interactivo
 
