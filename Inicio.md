@@ -36,3 +36,13 @@ La documentacion será generada en la carpeta `docs/build`.
 
 - Instalar [Cxx.jl](https://github.com/JuliaInterop/Cxx.jl) en julia v1.3; [ver comentarios](https://discourse.julialang.org/t/how-to-get-libllvm-9-0-1-so-on-ubuntu-18-04-required-by-cxx-package/40950)
 - Instalar [OctCall.jl](https://github.com/JuliaInterop/OctCall.jl)
+    - Usar julia v1.3.
+    - Primero probar que Cxx compila.
+    - Para que compile OctCall se puede requerir redireccionar alguna libreria. Por ejemplo,
+
+```bash
+[root@localhost 5.1.0]# cp /usr/lib64/libstdc++.so.6 /home/mforets/Tools/julia-1.3.1-linux-x86_64/julia-1.3.1/lib/julia
+cp: overwrite '/home/mforets/Tools/julia-1.3.1-linux-x86_64/julia-1.3.1/lib/julia/libstdc++.so.6'? yes
+[root@localhost 5.1.0]# cp /usr/lib64/libstdc++.so.6 /home/mforets/Tools/julia-1.3.1-linux-x86_64/julia-1.3.1/lib/
+```
+    - ver https://discourse.julialang.org/t/glibcxx-3-4-26-not-found-in-rcall/29113/11
