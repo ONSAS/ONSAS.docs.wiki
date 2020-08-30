@@ -34,5 +34,5 @@ La documentacion será generada en la carpeta `docs/build`.
 
 ## Integracion con Julia: uso interactivo
 
-- Instalar Cxx.jl en julia v1.3; [ver comentarios](https://discourse.julialang.org/t/how-to-get-libllvm-9-0-1-so-on-ubuntu-18-04-required-by-cxx-package/40950)
+- Instalar [Cxx.jl](https://github.com/JuliaInterop/Cxx.jl) en julia v1.3; [ver comentarios](https://discourse.julialang.org/t/how-to-get-libllvm-9-0-1-so-on-ubuntu-18-04-required-by-cxx-package/40950)
 - Instalar [OctCall.jl](https://github.com/JuliaInterop/OctCall.jl)
