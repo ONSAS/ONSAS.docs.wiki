@@ -49,3 +49,11 @@ cp: overwrite '/home/mforets/Tools/julia-1.3.1-linux-x86_64/julia-1.3.1/lib/juli
 ```
 
 - ver https://discourse.julialang.org/t/glibcxx-3-4-26-not-found-in-rcall/29113/11
+
+## Integracion con BibTex
+
+- instalar `BibTeXFormat.jl`
+
+```julia
+] dev https://github.com/mforets/BibTeXFormat.jl.git
+```
