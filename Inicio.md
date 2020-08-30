@@ -28,7 +28,11 @@ La documentacion será generada en la carpeta `docs/build`.
 - [Tutorial para configuar JupyerLab](https://subscription.packtpub.com/book/application_development/9781788998369/1/ch01lvl1sec23/configuring-julia-to-work-with-jupyterlab
 )
 
-## Integracion con Julia
+## Integracion con Julia: uso no interactivo
 
+- Intercambiar archivos con `MAT.jl`
+
+## Integracion con Julia: uso interactivo
+
+- Instalar Cxx.jl en julia v1.3; [ver comentarios](https://discourse.julialang.org/t/how-to-get-libllvm-9-0-1-so-on-ubuntu-18-04-required-by-cxx-package/40950)
 - Instalar [OctCall.jl](https://github.com/JuliaInterop/OctCall.jl)
-    - Instalar Cxx.jl en julia v1.3; [ver comentarios](https://discourse.julialang.org/t/how-to-get-libllvm-9-0-1-so-on-ubuntu-18-04-required-by-cxx-package/40950)
