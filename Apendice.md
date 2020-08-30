@@ -1,5 +1,3 @@
-# Cómo subir contenido
-
 Los tutoriales se encuentra en la carpeta `https://github.com/ONSAS/ONSAS_Tutorials/tree/master/tutorials`.
 
 - Para editar un tutorial existente, ubicar el archivo que contiene el tutorial, por ejemplo [linear_elastic.jl](https://github.com/ONSAS/ONSAS_Tutorials/blob/master/tutorials/LinearElastic/linear_elastic.jl) y editarlo directamente.
