@@ -52,6 +52,7 @@ cp: overwrite '/home/mforets/Tools/julia-1.3.1-linux-x86_64/julia-1.3.1/lib/juli
 
 ## Integracion con BibTex
 
+- instalar el paquete [BibTeX.jl](https://github.com/JuliaTeX/BibTeX.jl)
 - instalar [`BibTeXFormat.jl`](https://github.com/lucianolorenti/BibTeXFormat.jl).
 
 ```julia
