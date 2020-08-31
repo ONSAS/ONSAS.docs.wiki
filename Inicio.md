@@ -1,9 +1,14 @@
 ## Pasos para desarollar documentación
 
+
+### Instalar Julia
+
 1) Instalar Julia. En ubuntu, por ejemplo sería: 
 ```bash
 $ sudo apt-get install julia
 ```
+
+### Instalar dependencias
 
 2) Abrir una sesion de Julia, instalar `Documenter.jl` y descargar el repo de tutoriales.
 
@@ -22,6 +27,8 @@ julia> ]
 
 (@v1.5) pkg> dev http://github.com/ONSAS/ONSAS_Tutorials
 ```
+
+### Editar, previsualizar y publicar
 
 3) Editar los documentos. Para visualizar la documentación localmente, ejecutar el archivo `make.jl` dentro de la carpeta `docs`:
 
