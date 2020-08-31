@@ -8,9 +8,19 @@ $ sudo apt-get install julia
 2) Abrir una sesion de Julia, instalar `Documenter.jl` y descargar el repo de tutoriales.
 
 ```julia
-julia> ] add Documenter
+julia> ]
 
-julia> ] dev http://github.com/ONSAS/ONSAS_Tutorials
+(@v1.5) pkg>
+
+(@v1.5) pkg> add Documenter
+ 
+(@v1.5) pkg> add Plots
+
+(@v1.5) pkg> add BibTeX
+
+(@v1.5) pkg> add https://github.com/lucianolorenti/BibTeXFormat.jl.git
+
+(@v1.5) pkg> dev http://github.com/ONSAS/ONSAS_Tutorials
 ```
 
 3) Editar los documentos. Para visualizar la documentación localmente, ejecutar el archivo `make.jl` dentro de la carpeta `docs`:
