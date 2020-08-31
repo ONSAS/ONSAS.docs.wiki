@@ -21,6 +21,8 @@ julia> ]
  
 (@v1.5) pkg> add Plots
 
+(@v1.5) pkg> add LaTeXStrings
+
 (@v1.5) pkg> add BibTeX
 
 (@v1.5) pkg> add https://github.com/lucianolorenti/BibTeXFormat.jl.git
