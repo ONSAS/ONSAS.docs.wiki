@@ -81,3 +81,8 @@ cp: overwrite '/home/mforets/Tools/julia-1.3.1-linux-x86_64/julia-1.3.1/lib/juli
 ```julia
 ] dev https://github.com/mforets/BibTeXFormat.jl.git
 ```
+
+## Dependencias para compilar PDF
+- lualatex
+- python-pygments
+- minted (en texlive/extras)
