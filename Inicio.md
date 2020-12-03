@@ -38,13 +38,19 @@ Descargar repo de documentación:
 
 3) Editar los documentos. Para visualizar la documentación localmente, ejecutar el archivo `make.jl` dentro de la carpeta `docs`:
 
+1. En Linux:
 ```bash
 $ cd ~/.julia/dev/ONSAS_docs
 
 $ julia docs/make.jl
 ```
+1. En Windows:
+```bash
+julia> cd (".julia\\dev\\ONSAS_docs")
 
-La documentacion será generada en la carpeta `docs/build`.
+julia> include(".\\docs\\make.jl")
+```
+La documentación será generada en la carpeta `docs/build`.
 
 ## Herramientas
 
