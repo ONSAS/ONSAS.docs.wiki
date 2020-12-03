@@ -31,7 +31,7 @@ julia> ]
 Descargar repo de documentación:
 
 ```julia
-(@v1.5) pkg> dev http://github.com/ONSAS/ONSAS_docs
+(@v1.5) pkg> dev https://github.com/ONSAS/ONSAS_docs
 ```
 
 ### Editar, previsualizar y publicar
