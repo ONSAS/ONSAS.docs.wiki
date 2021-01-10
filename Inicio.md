@@ -36,7 +36,9 @@ Descargar repo de documentación:
 
 ### Editar, previsualizar y publicar
 
-3) Editar los documentos. Para visualizar la documentación localmente, ejecutar el archivo `make.jl` dentro de la carpeta `docs`:
+3) **Editar** los documentos en los que se quiera trabajar. 
+
+4) Una vez finalizada la edición, para **previsualizar** la documentación localmente, ejecutar el archivo `make.jl` dentro de la carpeta `docs`:
 
 En Linux:
 ```bash
@@ -50,12 +52,26 @@ julia> cd (".julia\\dev\\ONSAS_docs")
 
 julia> include(".\\docs\\make.jl")
 ```
-La documentación será generada en la carpeta `docs/build`.
+La documentación será generada en la carpeta `docs/build`. Ejecutar el archivo de extensión `.HTML` para visualizarlo.
+
+5) Para **publicar** el archivo, ejecutar desde la terminal:
+
+```bash
+cd ~/.julia/dev/ONSAS_docs
+
+git add <name of file>
+git commit -m "brief explanation of the file added/changed"
+git push origin 
+```
+
+6) Crear el **Pull request** desde la branch de trabajo hacia la branch **master**.
 
 ## Herramientas
 
 - [Tutorial para configuar JupyerLab](https://subscription.packtpub.com/book/application_development/9781788998369/1/ch01lvl1sec23/configuring-julia-to-work-with-jupyterlab
 )
+
+- [Editor de texto markdown](agrgar editores?)
 
 ## Integracion con Julia: uso no interactivo
 
