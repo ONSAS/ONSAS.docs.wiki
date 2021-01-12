@@ -68,10 +68,10 @@ git push origin
 
 ## Herramientas
 
-- [Tutorial para configuar JupyerLab](https://subscription.packtpub.com/book/application_development/9781788998369/1/ch01lvl1sec23/configuring-julia-to-work-with-jupyterlab
+- [Tutorial para configuar JupyterLab](https://subscription.packtpub.com/book/application_development/9781788998369/1/ch01lvl1sec23/configuring-julia-to-work-with-jupyterlab
 )
 
-- [Editor de texto markdown](agrgar editores?)
+- Editores/visualizadores de markdown: [ReText (en linux)](https://www.fossmint.com/retext-a-powerful-text-editor-for-markdown-and-restructuredtext/)... JupyterLab, Otros?
 
 ## Integracion con Julia: uso no interactivo
 
